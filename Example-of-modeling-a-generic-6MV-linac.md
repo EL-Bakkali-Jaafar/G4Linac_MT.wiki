@@ -110,6 +110,48 @@ G4LINAC_DATA_ANALYSIS-> NUMBER OF POSITRONS  CREATED IN EACH LINAC COMPONENT<br 
   1 WERE CREATED IN: TARGET<br />
   32 WERE CREATED IN: WORLD<br />
 
+To get dosimetric functions as percentage depth dose and cross-beam profile, user should use G4Linac_DoseCal GUI, the parameters show be like these:<br />
+
+> H5PhaseSpace Name~/G4Linac_MT_v1_r6/linac/Phsp/11.4-0.5-0.5/linacX6.h5<br />
+ZSTOP  0 cm<br />
+Voxelized Phantom Size Along X 20 cm<br />
+Voxelized Phantom Size Along Y 20 cm<br />
+Voxelized Phantom Size Along Z 20 cm<br />
+number Of Voxels Along X 40<br />
+number Of Voxels Along Y 40<br />
+number Of Voxels Along Z 40<br />
+Generator Flag 2<br />
+Particle recycling/splitting Number 20<br />
+NumberOf Events Per Thread 100000<br />
+Number Of Threads 11<br />
+Gamma, e- and e+ cut  1 mm<br />
+Read Out Geometry center Pos 0 0 12.5 cm<br />
+Path to the phantom geom file ~/G4Linac_MT_v1_r6/inputs/phantom/phantom.geom<br />
+After Ending  the dose calculation with the G4Linac_DoseCal GUI module, G4Linac_MT code will produce a DosimetricData file which can be processed by  G4Linac_DataAnalysis tool.<br />
+Examples of produced dosimetric functions curves and heat maps are shown below:<br />
+
+**Percentage Depth Dose (PDD)**<br />
+
+![image](https://user-images.githubusercontent.com/9360802/50455688-abbb0800-0947-11e9-87a1-d11315c752c7.png):<br />
+
+**Profile along X axis <br />**
+![image](https://user-images.githubusercontent.com/9360802/50455732-eb81ef80-0947-11e9-8ef2-b9d784ae808e.png)<br />
+
+
+**2D Dose heat map along z axis <br />**
+
+![image](https://user-images.githubusercontent.com/9360802/50455779-2b48d700-0948-11e9-9c9c-a854758090e0.png)<br />
+
+
+**2D Dose heat map along y axis <br />**
+
+![image](https://user-images.githubusercontent.com/9360802/50455866-ac07d300-0948-11e9-869d-285b0f2e4dd7.png)<br />
+
+
+**2D Dose heat map along x axis <br />**
+
+
+![image](https://user-images.githubusercontent.com/9360802/50455811-56332b00-0948-11e9-9642-de4d1c251cd9.png)
 
 
 
