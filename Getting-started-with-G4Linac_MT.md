@@ -2,7 +2,7 @@
 
 G4Linac_MT it hosted on GitHub and it can be obtained freely from the following link:
 
-> https://github.com/EL-Bakkali-Jaafar/G4Linac_MT
+> https://github.com/EL-Bakkali-Jaafar/G4Linac_MT/releases/download/v1.6.0/G4Linac_MT_v1_r6.tar.gz
 
 by clicking on “clone or download” button, anyone can get a copy of G4Linac_MT code. The compressed file should be unzipped, then user may see some folders as are showed in the below figure.
 
